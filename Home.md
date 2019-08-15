@@ -15,6 +15,7 @@ How to use interface
 
 Declaring type annotation
 
+
 > `var age:Number = 10`
 
 > `var name:String ="ankur"`
@@ -34,3 +35,6 @@ Declaring type annotation
 > `}`
 
 > `let car:Car = new Car()`
+
+`> var obj:{name:string;age:number}:{`
+`> name:"ank",age:"10" }`
