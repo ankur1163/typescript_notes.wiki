@@ -28,3 +28,9 @@ Declaring type annotation
 > `let now:Date = new Date();`
 
 > `let colors:string[]=["red","blue"]`
+
+> `class Car = {`
+
+> `}`
+
+> `let car:Car = new Car()`
