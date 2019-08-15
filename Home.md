@@ -16,3 +16,7 @@ How to use interface
 Declaring type annotation
 
 > `var age:Number = 10`
+> `var name:String ="ankur"`
+> `var male:boolean=true`
+> `var address:null =null;`
+> `var nothing:undefined = undefined;`
