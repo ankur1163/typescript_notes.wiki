@@ -24,3 +24,5 @@ Declaring type annotation
 > `var address:null =null;`
 
 > `var nothing:undefined = undefined;`
+
+> `let now:Date = new Date();`
