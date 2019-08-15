@@ -9,4 +9,4 @@ Interface
 
 How to use interface 
 
-`const todo = response.data as Todo;`
+> `const todo = response.data as Todo;`
