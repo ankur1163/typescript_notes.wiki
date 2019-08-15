@@ -26,3 +26,5 @@ Declaring type annotation
 > `var nothing:undefined = undefined;`
 
 > `let now:Date = new Date();`
+
+> `let colors:string[]=["red","blue"]`
