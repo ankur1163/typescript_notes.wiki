@@ -36,5 +36,5 @@ Declaring type annotation
 
 > `let car:Car = new Car()`
 
-`> var obj:{name:string;age:number}:{`
-`> name:"ank",age:"10" }`
+`> var obj:{name:string;age:number}:{
+`> name:"ank",age:"10" }
