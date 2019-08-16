@@ -38,3 +38,9 @@ Declaring type annotation
 
 `> var obj:{name:string;age:number}={
 `> name:"ank",age:"10" }
+
+function 
+
+> `const lognumber: (i:number =>void) = (i: number)=> {`
+> `console.log(i)`
+> `}`
