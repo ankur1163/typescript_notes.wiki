@@ -44,3 +44,8 @@ function
 > `const lognumber: (i:number =>void) = (i: number)=> {`
 > `console.log(i)`
 > `}`
+
+Assigning 2 types to variable 
+
+> `var num :boolean | number = false`
+> `Above, both boolean or number can be assigned to variable`
