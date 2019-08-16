@@ -51,3 +51,4 @@ Assigning 2 types to variable
 > `Above, both boolean or number can be assigned to variable`
 
 type Drink = [string,boolean,number];
+const pepsi: Drink = ['brown',true,40];
