@@ -49,3 +49,5 @@ Assigning 2 types to variable
 
 > `var num :boolean | number = false`
 > `Above, both boolean or number can be assigned to variable`
+
+type Drink = [string,boolean,number];
